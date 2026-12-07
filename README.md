@@ -118,7 +118,16 @@ The workflow will trigger automatically on pushes to the main/master branch or c
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The files in this repository (the Dockerfile, workflow and docs) are licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+### Third-party software in the built image
+
+The built image installs other software that keeps its own license. The MIT license above does not apply to it:
+
+- **Calibre** is installed unmodified from the official installer at https://download.calibre-ebook.com/linux-installer.sh. Calibre is licensed under the GNU GPL v3 (see https://github.com/kovidgoyal/calibre/blob/master/COPYRIGHT for its own notice and bundled third-party components). Its source code is available at https://github.com/kovidgoyal/calibre. This repository does not modify Calibre.
+- **Node.js**, **npm**, **poppler-utils** and the Ubuntu packages keep their own licenses.
+
+If you build on this image, you are responsible for the license obligations of what you distribute on top of it.
 
 ## Contributing
 
